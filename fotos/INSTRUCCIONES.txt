@@ -1,0 +1,23 @@
+CARPETA DE FOTOS - CASONA JAIDI
+================================
+
+Pon aquí las fotos del negocio con EXACTAMENTE estos nombres:
+
+  hero-bg.jpg          → Foto de fondo del banner principal (horizontal, grande)
+  nosotros.jpg         → Foto del local / del equipo / de Bambi
+  empanada.jpg         → Foto de empanada sencilla
+  empanada-especial.jpg → Foto de empanada especial
+  tamal.jpg            → Foto del tamal
+  pastel-pollo.jpg     → Foto del pastel de pollo
+  lechona.jpg          → Foto de la lechona (porción)
+  enchilada.jpg        → Foto de enchilada
+  masato.jpg           → Foto del masato
+  avena.jpg            → Foto de la avena
+  viernes-lechona.jpg  → Foto especial para la sección de viernes de lechona
+  desayuno.jpg         → Foto para la sección de desayunos
+
+TIPS:
+- Tamaño recomendado: 800x600px mínimo
+- Formato JPG o PNG (JPG es más ligero)
+- Si no tienes foto de un producto, no pasa nada, aparece un emoji en su lugar
+- Puedes cambiar los nombres en config.js si prefieres usar otros nombres
